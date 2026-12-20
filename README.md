@@ -1,53 +1,58 @@
-👋 Hi, I'm Axel!
+# 👋 Hi, I'm Axel!
 
-GenAI Engineer in Training | Python | Web Development | Generative AI
+**Design Engineer | Product Development | Software Engineering | Generative AI**
 
 Welcome to my GitHub profile!
 
-I'm currently pursuing further training as a GenAI Engineer with a focus on Software Engineering.
+I'm an experienced Design Engineer with more than 17 years of professional experience in mechanical engineering, product development, and technical design.
 
-After more than 15 years of professional experience in mechanical engineering and product development, I'm expanding my technical skills into programming, web development, and generative artificial intelligence.
+Currently, I'm expanding my professional expertise through further training in **Software Engineering with a specialization in Generative AI Engineering**.
 
-On this profile, I document my learning journey, programming exercises, experiments, and projects as I continue to develop my skills.
+My goal is to combine my extensive engineering background with modern software technologies and artificial intelligence to develop practical, intelligent solutions.
 
-🌱 What I'm Currently Learning
+## 🌱 What I'm Currently Learning
 
-Python – Programming fundamentals, functions, loops, and data structures
+- **Python** – Object-oriented programming, data structures, and application development
+- **Software Engineering** – Clean code, software architecture, testing, and project structure
+- **Backend Development** – Flask, FastAPI, and REST APIs
+- **Databases** – SQL and SQLite
+- **Generative AI** – Large Language Models (LLMs), AI Agents, and AI-powered applications
+- **Development Tools** – Git, GitHub, PyCharm, and pytest
 
-HTML – Structuring and building web pages
+## 💻 My Projects
 
-CSS – Styling and designing modern websites
+I use this profile to document my learning progress and practical software development projects.
 
-Git & GitHub – Version control and project documentation
+- **Python Projects** – Programming exercises and applications focused on Python fundamentals and object-oriented programming.
+- **Web Applications** – Backend development using Flask, FastAPI, and databases.
+- **API Integration** – Working with external APIs and connecting software applications.
+- **Generative AI** – Exploring LLM integrations, AI-powered applications, and AI Agents.
+- **Software Engineering** – Applying structured development practices, testing, and version control.
 
-APIs & Generative AI – Exploring how to build AI-powered applications
+## 🚀 My Professional Goals
 
-💻 My Learning Projects
+I aim to combine my experience in mechanical engineering and product development with software engineering and generative AI.
 
-Python Exercises – Practical coding challenges to strengthen my programming skills.
+My professional interests include:
 
-Python Movie Manager – Practicing functions, movie ratings, search functionality, and statistics.
+- Design Engineering & Product Development
+- Python Development & Backend Engineering
+- Software Engineering
+- Generative AI Engineering
+- AI Application Development & AI Agents
+- Intelligent Automation and Industrial Applications
 
-AI Chatbot – Exploring how to connect Python applications to AI models through an API.
+I'm particularly interested in opportunities at the intersection of traditional engineering, software development, and artificial intelligence.
 
-Web Development – Learning HTML and CSS to create websites and gradually build my own web projects.
+## 🛠️ My Professional Background
 
-🚀 My Goals
+- **17+ years of experience** in mechanical engineering and product development
+- Mechanical design and 3D CAD modelling
+- Development of technical components and assemblies
+- Design for manufacturing and process optimization
+- Product development from concept to series production
+- Currently expanding my expertise in Software Engineering and Generative AI
 
-I want to continuously improve my skills in Python, HTML, and CSS so that I can develop my own websites and applications.
-
-In the long term, I aim to combine web development with software engineering and generative AI to create interactive websites, useful applications, and intelligent AI-powered solutions.
-
-🛠️ My Professional Background
-
-More than 15 years of experience in mechanical engineering and product development
-
-3D CAD design and technical problem-solving
-
-Process optimization and design for manufacturing
-
-Currently expanding my skills in Python, HTML, CSS, and generative AI
-
-⚡ Beyond Coding
+## ⚡ Beyond Coding
 
 🏀 Basketball | 🎸 Guitar | 🌍 Travelling
